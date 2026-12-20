@@ -2,7 +2,7 @@
 
 MVSEP デスクトップクライアント。音楽をボーカル、伴奏、ドラム、ベースなどのトラックに分離します。ドラッグアンドドロップアップロード、ワンクリック操作、タスク管理、再開可能なダウンロードに対応しています。
 
-[![License](https://img.shields.io/crates/l/mvsep-api-tester.svg)](https://crates.io/crates/mvsep-api-tester)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 [![Crates.io](https://img.shields.io/crates/v/mvsep-api-tester.svg)](https://crates.io/crates/mvsep-api-tester)
 [![Crates.io](https://img.shields.io/crates/v/mvsep-gui.svg)](https://crates.io/crates/mvsep-gui)
 [![Docs](https://docs.rs/mvsep-api-tester/badge.svg)](https://docs.rs/mvsep-api-tester)
@@ -205,4 +205,4 @@ mvsep-rs/
 
 ## ライセンス
 
-Apache License 2.0
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) の下で提供されます。

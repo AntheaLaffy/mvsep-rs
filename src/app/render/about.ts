@@ -27,7 +27,7 @@ export function renderAboutPageHtml(args: RenderAboutPageArgs): string {
           <p class="text-text-secondary mb-4">${t('app.title')}</p>
           <p class="text-text-muted">${t('about.version')}: ${appVersion}</p>
           <p class="text-text-muted">Author: 如月风铃</p>
-          <p class="text-text-muted">License: Apache-2.0</p>
+          <p class="text-text-muted">License: MITNC-1.0</p>
           <div class="mt-5 flex flex-wrap items-center justify-center gap-3">
             <button class="btn btn-primary" data-action="check-for-updates" ${updateCheckStatus === 'checking' ? 'disabled' : ''}>
               ${updateCheckStatus === 'checking' ? t('about.checkingUpdates') : t('about.checkUpdates')}

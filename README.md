@@ -2,7 +2,7 @@
 
 MVSEP desktop client for separating music into vocal, accompaniment, drums, bass and other tracks. Supports drag-and-drop upload, one-click operation, task management, and resumable downloads.
 
-[![License](https://img.shields.io/crates/l/mvsep-api-tester.svg)](https://crates.io/crates/mvsep-api-tester)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 [![Crates.io](https://img.shields.io/crates/v/mvsep-api-tester.svg)](https://crates.io/crates/mvsep-api-tester)
 [![Crates.io](https://img.shields.io/crates/v/mvsep-gui.svg)](https://crates.io/crates/mvsep-gui)
 [![Docs](https://docs.rs/mvsep-api-tester/badge.svg)](https://docs.rs/mvsep-api-tester)
@@ -207,4 +207,4 @@ If you encounter issues:
 
 ## License
 
-Apache License 2.0
+Licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
